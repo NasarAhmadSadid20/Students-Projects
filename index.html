@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NETLINKS Web Development Class — Student Projects</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="eyebrow">NETLINKS &middot; Web Development Training</div>
+      <div class="eyebrow">Omid Afghanistan Academy</div>
+      <h1>Student Projects Showcase</h1>
+      <p class="tagline">
+        The websites our trainees designed, built, and published during the
+        front-end web development course.
+      </p>
+    </header>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="num" id="statStudents">0</div>
+        <div class="label">Students</div>
+      </div>
+      <div class="stat">
+        <div class="num" id="statProjects">0</div>
+        <div class="label">Projects Published</div>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <h2>Our Students</h2>
+      <input
+        id="search"
+        type="search"
+        placeholder="Search by name or project&hellip;"
+      />
+    </div>
+
+    <main class="grid" id="grid"></main>
+
+    <div class="projects-panel" id="projectsPanel">
+      <div class="panel-overlay"></div>
+      <div class="panel-box">
+        <button class="close-panel" id="closePanel">&times;</button>
+        <h2 id="panelStudentName"></h2>
+        <div class="project-list" id="projectList"></div>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        NETLINKS Web Development Class &mdash; 2026 &middot; Trainer: Mohammad
+        Dawood Saddiqi
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
